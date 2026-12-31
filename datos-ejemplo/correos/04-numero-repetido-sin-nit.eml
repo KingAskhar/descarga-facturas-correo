@@ -1,0 +1,31 @@
+From: Proveedor Ejemplo 5 SAS <proveedor5@ejemplo.com>
+To: tu-correo@ejemplo.com
+Subject: Factura FE770
+Date: Thu, 12 Nov 2026 08:00:00 -0500
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="ejemplo04-numero-repetido-sin-nit0"
+
+--ejemplo04-numero-repetido-sin-nit0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Correo inventado para probar el programa.
+
+--ejemplo04-numero-repetido-sin-nit0
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="FE770.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjQKMSAwIG9iajw8L1R5cGUvQ2F0YWxvZy9QYWdlcyAyIDAgUj4+ZW5kb2JqCjIgMCBv
+Ymo8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PmVuZG9iagozIDAgb2JqPDwvVHlw
+ZS9QYWdlL1BhcmVudCAyIDAgUi9NZWRpYUJveFswIDAgNTk1IDg0Ml0vQ29udGVudHMgNCAwIFIv
+UmVzb3VyY2VzPDwvRm9udDw8L0YxIDUgMCBSPj4+Pj4+ZW5kb2JqCjQgMCBvYmo8PC9MZW5ndGgg
+NTU+PnN0cmVhbQpCVCAvRjEgMTggVGYgNjAgNzYwIFRkIChGYWN0dXJhIGRlIGVqZW1wbG8gRkU3
+NzApIFRqIEVUCmVuZHN0cmVhbWVuZG9iago1IDAgb2JqPDwvVHlwZS9Gb250L1N1YnR5cGUvVHlw
+ZTEvQmFzZUZvbnQvSGVsdmV0aWNhPj5lbmRvYmoKeHJlZgowIDYKMDAwMDAwMDAwMCA2NTUzNSBm
+IAowMDAwMDAwMDA5IDAwMDAwIG4gCjAwMDAwMDAwNTIgMDAwMDAgbiAKMDAwMDAwMDEwMSAwMDAw
+MCBuIAowMDAwMDAwMjExIDAwMDAwIG4gCjAwMDAwMDAzMTEgMDAwMDAgbiAKdHJhaWxlcjw8L1Np
+emUgNi9Sb290IDEgMCBSPj4Kc3RhcnR4cmVmCjM3MgolJUVPRgo=
+
+--ejemplo04-numero-repetido-sin-nit0--

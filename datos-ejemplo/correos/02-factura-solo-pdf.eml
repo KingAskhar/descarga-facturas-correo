@@ -1,0 +1,31 @@
+From: Proveedor Ejemplo 2 SAS <proveedor2@ejemplo.com>
+To: tu-correo@ejemplo.com
+Subject: =?utf-8?q?Env=C3=ADo?= factura FV-2001
+Date: Fri, 06 Nov 2026 08:00:00 -0500
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="ejemplo02-factura-solo-pdf0"
+
+--ejemplo02-factura-solo-pdf0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Correo inventado para probar el programa.
+
+--ejemplo02-factura-solo-pdf0
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="FV2001.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjQKMSAwIG9iajw8L1R5cGUvQ2F0YWxvZy9QYWdlcyAyIDAgUj4+ZW5kb2JqCjIgMCBv
+Ymo8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PmVuZG9iagozIDAgb2JqPDwvVHlw
+ZS9QYWdlL1BhcmVudCAyIDAgUi9NZWRpYUJveFswIDAgNTk1IDg0Ml0vQ29udGVudHMgNCAwIFIv
+UmVzb3VyY2VzPDwvRm9udDw8L0YxIDUgMCBSPj4+Pj4+ZW5kb2JqCjQgMCBvYmo8PC9MZW5ndGgg
+NTY+PnN0cmVhbQpCVCAvRjEgMTggVGYgNjAgNzYwIFRkIChGYWN0dXJhIGRlIGVqZW1wbG8gRlYy
+MDAxKSBUaiBFVAplbmRzdHJlYW1lbmRvYmoKNSAwIG9iajw8L1R5cGUvRm9udC9TdWJ0eXBlL1R5
+cGUxL0Jhc2VGb250L0hlbHZldGljYT4+ZW5kb2JqCnhyZWYKMCA2CjAwMDAwMDAwMDAgNjU1MzUg
+ZiAKMDAwMDAwMDAwOSAwMDAwMCBuIAowMDAwMDAwMDUyIDAwMDAwIG4gCjAwMDAwMDAxMDEgMDAw
+MDAgbiAKMDAwMDAwMDIxMSAwMDAwMCBuIAowMDAwMDAwMzEyIDAwMDAwIG4gCnRyYWlsZXI8PC9T
+aXplIDYvUm9vdCAxIDAgUj4+CnN0YXJ0eHJlZgozNzMKJSVFT0YK
+
+--ejemplo02-factura-solo-pdf0--

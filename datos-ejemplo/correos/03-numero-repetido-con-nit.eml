@@ -1,0 +1,38 @@
+From: Proveedor Ejemplo 3 SAS <proveedor3@ejemplo.com>
+To: tu-correo@ejemplo.com
+Subject: 999999003;Proveedor Ejemplo 3 SAS;SETT500;01;Proveedor Ejemplo 3 SAS
+Date: Mon, 09 Nov 2026 08:00:00 -0500
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="ejemplo03-numero-repetido-con-nit0"
+
+--ejemplo03-numero-repetido-con-nit0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Correo inventado para probar el programa.
+
+--ejemplo03-numero-repetido-con-nit0
+Content-Type: application/zip
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="SETT500.zip"
+MIME-Version: 1.0
+
+UEsDBBQAAAAAAABAZV3xhTSToQAAAKEAAAALAAAAU0VUVDUwMC54bWw8P3htbCB2ZXJzaW9uPScx
+LjAnIGVuY29kaW5nPSdVVEYtOCc/Pgo8RmFjdHVyYURlRWplbXBsbz48TnVtZXJvPlNFVFQ1MDA8
+L051bWVybz48TklUPjk5OTk5OTAwMzwvTklUPjxOb21icmU+UHJvdmVlZG9yIEVqZW1wbG8gMyBT
+QVM8L05vbWJyZT48L0ZhY3R1cmFEZUVqZW1wbG8+ClBLAwQUAAAAAAAAQGVdPBB/YEMCAABDAgAA
+CwAAAFNFVFQ1MDAucGRmJVBERi0xLjQKMSAwIG9iajw8L1R5cGUvQ2F0YWxvZy9QYWdlcyAyIDAg
+Uj4+ZW5kb2JqCjIgMCBvYmo8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PmVuZG9i
+agozIDAgb2JqPDwvVHlwZS9QYWdlL1BhcmVudCAyIDAgUi9NZWRpYUJveFswIDAgNTk1IDg0Ml0v
+Q29udGVudHMgNCAwIFIvUmVzb3VyY2VzPDwvRm9udDw8L0YxIDUgMCBSPj4+Pj4+ZW5kb2JqCjQg
+MCBvYmo8PC9MZW5ndGggODM+PnN0cmVhbQpCVCAvRjEgMTggVGYgNjAgNzYwIFRkIChGYWN0dXJh
+IGRlIGVqZW1wbG8gU0VUVDUwMCAtIFByb3ZlZWRvciBFamVtcGxvIDMgU0FTKSBUaiBFVAplbmRz
+dHJlYW1lbmRvYmoKNSAwIG9iajw8L1R5cGUvRm9udC9TdWJ0eXBlL1R5cGUxL0Jhc2VGb250L0hl
+bHZldGljYT4+ZW5kb2JqCnhyZWYKMCA2CjAwMDAwMDAwMDAgNjU1MzUgZiAKMDAwMDAwMDAwOSAw
+MDAwMCBuIAowMDAwMDAwMDUyIDAwMDAwIG4gCjAwMDAwMDAxMDEgMDAwMDAgbiAKMDAwMDAwMDIx
+MSAwMDAwMCBuIAowMDAwMDAwMzM5IDAwMDAwIG4gCnRyYWlsZXI8PC9TaXplIDYvUm9vdCAxIDAg
+Uj4+CnN0YXJ0eHJlZgo0MDAKJSVFT0YKUEsBAhQAFAAAAAAAAEBlXfGFNJOhAAAAoQAAAAsAAAAA
+AAAAAAAAAIABAAAAAFNFVFQ1MDAueG1sUEsBAhQAFAAAAAAAAEBlXTwQf2BDAgAAQwIAAAsAAAAA
+AAAAAAAAAIABygAAAFNFVFQ1MDAucGRmUEsFBgAAAAACAAIAcgAAADYDAAAAAA==
+
+--ejemplo03-numero-repetido-con-nit0--
